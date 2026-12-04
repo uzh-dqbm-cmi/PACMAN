@@ -1,0 +1,15 @@
+.venv
+__pycache__/
+*.py[cod]
+/.serena/
+.DS_Store
+
+# Benchmark files obtained from GGS
+/data/landscapes/*/ground_truth.csv
+/data/oracles/*/cnn_oracle.ckpt
+
+# Starting pools generated locally
+/data/pools/*/base_seqs.csv
+
+/outputs/
+/reference/road_to_neurips_2026_sydney (17).zip
